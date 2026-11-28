@@ -1,0 +1,63 @@
+/* ページ全体の設定 */
+body {
+  font-family: sans-serif;
+}
+
+/* 見出しの設定 */
+h1 {
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+/* おみくじの結果表示エリア */
+#result-area {
+  margin-top: 20px;
+}
+
+/* 結果カードの余白 */
+#result-area .card-body {
+  padding: 25px;
+}
+
+/* おみくじの結果の文字色 */
+
+/* 大吉 */
+.text-danger {
+  color: #dc3545 !important;
+}
+
+/* 中吉 */
+.text-primary {
+  color: #ff9500 !important;
+}
+
+/* 小吉 */
+.text-success {
+  color: #b8ae00 !important;
+}
+
+/* 末吉 */
+.text-secondary {
+  color: #00ff2a !important;
+}
+
+/* 凶 */
+.text-dark {
+  color: #2d004e !important;
+}
+
+/* 大凶 */
+.text-purple {
+  color: rgb(0, 0, 0) !important;
+}
+
+/* おみくじを引いた回数 */
+#draw-count {
+  font-weight: bold;
+  color: #555;
+}
+
+/* X投稿ボタン */
+#tweet-area a {
+  font-weight: bold;
+}
